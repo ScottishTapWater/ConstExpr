@@ -8,6 +8,6 @@
     <ArchonSettingsFile>$(MSBuildThisFileDirectory)../.archonanalysers</ArchonSettingsFile>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="ArchonAnalysers" Version="1.0.1" PrivateAssets="all" />
+    <PackageReference Include="ArchonAnalysers" Version="1.1.0" PrivateAssets="all" />
   </ItemGroup>
 </Project>
